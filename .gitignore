@@ -39,3 +39,4 @@ build/
 
 # Служебные папки и рабочие деревья агента GigaCode
 .gigacode_vsc/
+gigacode.json

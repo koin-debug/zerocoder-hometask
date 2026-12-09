@@ -36,3 +36,6 @@ build/
 
 # Pickle files
 *.pkl
+
+# Служебные папки и рабочие деревья агента GigaCode
+.gigacode_vsc/

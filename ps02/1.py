@@ -1,9 +1,10 @@
 import requests
 
-url = 'https://api.github.com'
+url = 'https://api.github.com/search/repositories'
 headers = {'User-Agent': 'zerocoder-learning-script'}
+params = {'q': 'html', 'sort': 'stars', 'order': 'desc'}
 
-response = requests.get(url, headers=headers, timeout=10)
+response = requests.get(url, headers=headers, params=params, timeout=10)
 print(response.status_code)
 
 if response.ok:

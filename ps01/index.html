@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мир котиков — учебная страница для парсинга</title>
+    <style>
+        /* Базовые стили всей страницы */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f6f9;
+            color: #2c3e50;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* Шапка сайта */
+        header {
+            background-color: #3b5998;
+            color: #ffffff;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        header h1 {
+            margin: 0 0 10px 0;
+            font-size: 28px;
+        }
+
+        /* Основной контейнер */
+        .container {
+            max-width: 850px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        /* Карточки котиков (удобный повторяющийся блок для парсинга) */
+        .cat-card {
+            background-color: #ffffff;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            border-left: 5px solid #ff9800;
+        }
+
+        .cat-name {
+            margin: 0 0 8px 0;
+            color: #d35400;
+            font-size: 22px;
+        }
+
+        .cat-breed {
+            display: inline-block;
+            background-color: #eef2f7;
+            color: #34495e;
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-size: 13px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .cat-info {
+            list-style: none;
+            padding: 0;
+            margin: 10px 0 0 0;
+        }
+
+        .cat-info li {
+            margin-bottom: 4px;
+        }
+
+        /* Блок интересных фактов */
+        #facts-section {
+            background-color: #fff8e7;
+            border: 1px solid #ffe082;
+            border-radius: 10px;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #7f8c8d;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🐾 Каталог котиков</h1>
+        <p class="subtitle">Простой учебный сайт для знакомства с HTML, CSS и парсингом</p>
+    </header>
+
+    <main class="container">
+        <!-- Карточка 1 -->
+        <article class="cat-card" data-cat-id="1">
+            <h2 class="cat-name">Барсик</h2>
+            <span class="cat-breed">Сибирская</span>
+            <p class="cat-desc">Любит спать на клавиатуре во время написания кода и охотиться за курсором мыши.</p>
+            <ul class="cat-info">
+                <li><strong>Возраст:</strong> <span class="age">3 года</span></li>
+                <li><strong>Любимое лакомство:</strong> <span class="food">Куриная грудка</span></li>
+            </ul>
+        </article>
+
+        <!-- Карточка 2 -->
+        <article class="cat-card" data-cat-id="2">
+            <h2 class="cat-name">Мурка</h2>
+            <span class="cat-breed">Британская короткошёрстная</span>
+            <p class="cat-desc">Спокойная и независимая кошка, предпочитает наблюдать за птицами с подоконника.</p>
+            <ul class="cat-info">
+                <li><strong>Возраст:</strong> <span class="age">5 лет</span></li>
+                <li><strong>Любимое лакомство:</strong> <span class="food">Лосось</span></li>
+            </ul>
+        </article>
+
+        <!-- Карточка 3 -->
+        <article class="cat-card" data-cat-id="3">
+            <h2 class="cat-name">Рыжик</h2>
+            <span class="cat-breed">Мейн-кун</span>
+            <p class="cat-desc">Огромный добродушный кот, который умеет приносить мячик почти как собака.</p>
+            <ul class="cat-info">
+                <li><strong>Возраст:</strong> <span class="age">2 года</span></li>
+                <li><strong>Любимое лакомство:</strong> <span class="food">Индейка</span></li>
+            </ul>
+        </article>
+
+        <!-- Секция с id для отработки поиска по идентификатору -->
+        <section id="facts-section">
+            <h3>Интересные факты о котах</h3>
+            <ol class="facts-list">
+                <li>Кошки проводят во сне около 70% своей жизни.</li>
+                <li>У каждого кота уникальный рисунок на носу, как отпечатки пальцев у людей.</li>
+                <li>Кошки не чувствуют сладкого вкуса.</li>
+            </ol>
+        </section>
+    </main>
+
+    <footer>
+        <p>Учебный проект • 2026</p>
+    </footer>
+
+</body>
+</html>
